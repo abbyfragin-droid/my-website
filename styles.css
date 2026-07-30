@@ -1,0 +1,29 @@
+body{
+    font_size: 50px;
+    font-style: bold;
+
+}
+body {
+    background-color: #fff7ed;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+
+header{
+    color:red;
+}
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+    }
+}
